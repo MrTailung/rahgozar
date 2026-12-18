@@ -1,0 +1,9 @@
+.ch-add{position:sticky;bottom:16px;z-index:50;display:block;width:56px;height:56px;margin:8px 16px 16px auto;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;line-height:56px;cursor:pointer;box-shadow:0 4px 12px #0006}
+.ch-del{flex:none;align-self:center;width:36px;height:36px;border:0;background:none;color:var(--muted);cursor:pointer}
+.ch-box{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:#000a;font-family:var(--font)}
+.ch-box[hidden]{display:none}
+.ch-box form{width:min(320px,90%);padding:20px;border-radius:14px;background:var(--panel);color:var(--text)}
+.ch-box input{width:100%;box-sizing:border-box;margin-top:12px;padding:10px 0;border:0;border-bottom:2px solid var(--accent);background:none;color:var(--text);font:inherit;direction:ltr}
+.ch-box button{margin-top:16px;margin-left:8px;padding:8px 18px;border:0;border-radius:8px;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
+.ch-box #ch-cancel{background:none;color:var(--accent)}
+#ch-error{margin:8px 0 0;color:#e56555;font-size:13px}
